@@ -1,10 +1,10 @@
 from bisect import*
 import os
-f=os.listdir('/input')[0]
-d=map(int,open('/input/'+f).read().split())
+a=os.listdir('/input')[0]
+t=map(int,open('/input/'+a).read().split())
 n=next
-w=open('/output/'+f[:-2]+'out','w').write
-for _ in[0]*n(d):
+w=open(f'/output/{a[:-2]}out','w').write
+for _ in[0]*n(t):
  s=[]
- for _ in[0]*n(d):x=n(d);s[(j:=bisect_left(s,x)):j+1]=x,
+ for _ in[0]*n(t):x=n(t);s[(j:=bisect_left(s,x)):j+1]=x,
  w(f'{len(s)}\n')
